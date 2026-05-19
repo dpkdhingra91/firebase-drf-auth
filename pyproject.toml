@@ -1,0 +1,32 @@
+[project]
+name = "firebase-drf-auth"
+version = "0.1.0"
+description = "Firebase ID token authentication as a Django REST Framework auth class, with LRU token caching."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Deepak Dhingra", email = "dpkdhingra91@gmail.com"}]
+keywords = ["django", "drf", "firebase", "authentication", "rest-framework", "auth"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Framework :: Django",
+    "Framework :: Django :: 4.0",
+    "Framework :: Django :: 5.0",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = [
+    "djangorestframework>=3.14",
+    "firebase-admin>=6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/dpkdhingra91/firebase-drf-auth"
+Issues = "https://github.com/dpkdhingra91/firebase-drf-auth/issues"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
