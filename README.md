@@ -77,3 +77,7 @@ If you DO need ORM users, lift this code and add `Models.objects.update_or_creat
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+*Extracted from the production stack behind [AI Interview Agents](https://www.aiinterviewagents.com) — an AI voice interview platform.*
